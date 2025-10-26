@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de Orden</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h2>Generar orden de compra</h2>
+
+<form id="form-agregar-producto">
+    <input type="number" id="usuario-id" placeholder="ID de usuario" required />
+    <select id="producto-id" required></select>
+    <input type="number" id="cantidad" placeholder="Cantidad" required />
+    <button type="submit">Agregar producto</button>
+</form>
+
+<h3>Detalle de la orden</h3>
+<table>
+    <thead>
+    <tr>
+        <th>Producto</th>
+        <th>Precio</th>
+        <th>Cantidad</th>
+        <th>Subtotal</th>
+        <th>Acción</th>
+    </tr>
+    </thead>
+    <tbody id="detalle-tabla"></tbody>
+</table>
+
+<p>Total: Q<span id="total-orden">0.00</span></p>
+<button id="finalizar-compra">Finalizar compra</button>
+
+<script src="js/orden.js"></script>
+</body>
+</html>
+

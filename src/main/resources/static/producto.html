@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestión de Productos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h2>Gestión de productos</h2>
+
+<form id="form-producto">
+    <input type="text" id="nombre" placeholder="Nombre" required>
+    <input type="text" id="descripcion" placeholder="Descripción" required>
+    <input type="number" id="precio" placeholder="Precio" required>
+    <input type="number" id="stock" placeholder="Stock" required>
+    <input type="text" id="categoria" placeholder="Categoría" required>
+    <button type="submit">Agregar producto</button>
+</form>
+
+<h3>Lista de productos</h3>
+<ul id="lista-productos">
+    <!-- Los productos se cargarán aquí dinámicamente -->
+</ul>
+
+<script src="js/producto.js"></script>
+</body>
+</html>
